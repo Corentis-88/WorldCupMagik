@@ -1,5 +1,191 @@
 [
   {
+    "id": "app_scan_869f8733",
+    "createdAt": "2026-12-09T12:49:37.789Z",
+    "scheduled": true,
+    "settings": {
+      "stake": 10,
+      "risk": 58,
+      "daysAhead": 14
+    },
+    "riskProfile": {
+      "key": "calculated",
+      "label": "Calculated Risk",
+      "description": "Uses public odds, team form, news, and value signals without just following favourites."
+    },
+    "fixtureWindow": {
+      "daysAhead": 14,
+      "selectedFixtures": 0,
+      "usedFallbackNextFixtures": false
+    },
+    "collected": {
+      "fixtures": 49,
+      "oddsRecords": 0,
+      "survivabilityOddsRecords": 0,
+      "scorerOddsRecords": 0,
+      "heatRecords": 0,
+      "squadDepthRecords": 0,
+      "playerStats": 805,
+      "newsArticles": 35,
+      "teamStats": 0,
+      "matchHistoryRecords": 0,
+      "postMatchStatsCollected": 17,
+      "postMatchStatsRecords": 80,
+      "outcomeRecordsSettled": 0,
+      "predictionReflectionsSettled": 0,
+      "intelligenceObservations": 0,
+      "sourceDiagnostics": 9
+    },
+    "dataQuality": {
+      "readiness": "collecting",
+      "sourceOk": 6,
+      "sourceEmpty": 3,
+      "sourceErrors": 0,
+      "fixtureCount": 0,
+      "freshOddsRecords": 0,
+      "freshSurvivabilityOddsRecords": 0,
+      "freshScorerOddsRecords": 0,
+      "freshHeatRecords": 0,
+      "freshSquadDepthRecords": 0,
+      "oddsHistoryRecords": 48536,
+      "survivabilityOddsHistoryRecords": 435,
+      "scorerOddsHistoryRecords": 16008,
+      "heatHistoryRecords": 5189,
+      "squadDepthHistoryRecords": 51,
+      "playerStatsRecords": 805,
+      "playerShotCoverage": 0,
+      "playerAssistCoverage": 0.017,
+      "newsArticleCount": 35,
+      "teamStatsCount": 0,
+      "postMatchStatsRecords": 80,
+      "realPostMatchTeamCoverage": 0,
+      "usefulRealMetricTeamCoverage": 0,
+      "teamRealMetricCoverage": [],
+      "selectedPostMatchFixtureCoverage": 0,
+      "averageEventMetricQuality": 0,
+      "estimatedMetricOnlyTeams": [],
+      "teamsWithRecentMatches": 0,
+      "requiredTeamCount": 0,
+      "teamsWithTwentyMatchSamples": 0,
+      "teamTwentyMatchCoverage": 0,
+      "minimumTeamMatchSample": 0,
+      "missingTwentyMatchTeams": [],
+      "fixtureOddsCoverage": 0,
+      "fixtureHeatCoverage": 0,
+      "squadDepthCoverage": 0,
+      "climateProfileCoverage": 0,
+      "heatMemoryCoverage": 0,
+      "missingClimateProfileTeams": [],
+      "missingHeatMemoryTeams": [],
+      "fixtureNewsCoverage": 0,
+      "sourceFailureRate": 0.333,
+      "marketReadiness": {
+        "coreResultsAndGoals": "partial",
+        "scorers": "collecting",
+        "assists": "collecting",
+        "playerShots": "collecting"
+      },
+      "message": "The database is still collecting real public-web data, including full 20-match team samples. Missing sources are visible in source health."
+    },
+    "sourceHealth": {
+      "byKind": {
+        "fixtures": {
+          "ok": 1,
+          "empty": 1,
+          "error": 0,
+          "records": 49
+        },
+        "post_match_stats_schedule": {
+          "ok": 1,
+          "empty": 0,
+          "error": 0,
+          "records": 21
+        },
+        "post_match_stats_boxscores": {
+          "ok": 1,
+          "empty": 0,
+          "error": 0,
+          "records": 17
+        },
+        "news": {
+          "ok": 2,
+          "empty": 1,
+          "error": 0,
+          "records": 36
+        },
+        "odds-integrity": {
+          "ok": 1,
+          "empty": 0,
+          "error": 0,
+          "records": 0
+        },
+        "squad_depth": {
+          "ok": 0,
+          "empty": 1,
+          "error": 0,
+          "records": 0
+        }
+      },
+      "failures": [
+        {
+          "id": "source_744b7b7d",
+          "createdAt": "2026-12-09T12:49:37.789Z",
+          "kind": "fixtures",
+          "source": "DCS World Cup public schedule",
+          "url": "https://wc.dcs.pm/",
+          "status": "empty",
+          "records": 0,
+          "reason": "Fetched public page but found no fixture rows matching team-v-team patterns."
+        },
+        {
+          "id": "source_88174751",
+          "createdAt": "2026-12-09T12:49:37.789Z",
+          "kind": "news",
+          "source": "FIFA World Cup Articles",
+          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
+          "status": "empty",
+          "records": 0,
+          "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
+        },
+        {
+          "id": "source_82ffbddd",
+          "createdAt": "2026-12-09T12:49:37.789Z",
+          "kind": "squad_depth",
+          "source": "Wikipedia 2026 FIFA World Cup squads",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+          "status": "empty",
+          "records": 0,
+          "reason": "Fetched shared squad page but found no usable team squad sections."
+        }
+      ]
+    },
+    "intelligence": {
+      "teamCount": 0,
+      "observationCount": 0,
+      "outcomeLearningCount": 3039,
+      "predictionReflectionCount": 3127,
+      "lastOutcomeSettlement": {
+        "examinedLegCount": 3654,
+        "insertedCount": 0,
+        "skipped": {
+          "noRecommendations": 0,
+          "noMatch": 138,
+          "unknownMarket": 305,
+          "latePrediction": 0,
+          "alreadySettled": 3211
+        }
+      },
+      "lastPredictionReflection": {
+        "examinedPredictionCount": 9909,
+        "insertedCount": 0,
+        "updatedCount": 3163,
+        "upsertedCount": 3163
+      }
+    },
+    "eligibleLegCount": 0,
+    "betslip": []
+  },
+  {
     "id": "app_scan_1163242f",
     "createdAt": "2026-12-08T11:53:44.427Z",
     "scheduled": true,
@@ -100530,623 +100716,6 @@
             "bookmaker": "QuickBet",
             "decimalOdds": 1.95,
             "modelProbability": 0.6353,
-            "confidence": 0.7578,
-            "riskTag": "calculated_risk"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "app_scan_eba92444",
-    "createdAt": "2026-06-12T16:46:46.467Z",
-    "scheduled": true,
-    "settings": {
-      "stake": 10,
-      "risk": 58,
-      "daysAhead": 14
-    },
-    "riskProfile": {
-      "key": "calculated",
-      "label": "Calculated Risk",
-      "description": "Uses public odds, team form, news, and value signals without just following favourites."
-    },
-    "fixtureWindow": {
-      "daysAhead": 14,
-      "selectedFixtures": 65,
-      "usedFallbackNextFixtures": false
-    },
-    "collected": {
-      "fixtures": 76,
-      "oddsRecords": 1557,
-      "survivabilityOddsRecords": 3,
-      "scorerOddsRecords": 153,
-      "heatRecords": 60,
-      "squadDepthRecords": 48,
-      "playerStats": 819,
-      "newsArticles": 35,
-      "teamStats": 48,
-      "matchHistoryRecords": 881,
-      "outcomeRecordsSettled": 16,
-      "intelligenceObservations": 48,
-      "sourceDiagnostics": 316
-    },
-    "dataQuality": {
-      "readiness": "ready",
-      "sourceOk": 228,
-      "sourceEmpty": 78,
-      "sourceErrors": 10,
-      "fixtureCount": 65,
-      "freshOddsRecords": 1557,
-      "freshSurvivabilityOddsRecords": 3,
-      "freshScorerOddsRecords": 153,
-      "freshHeatRecords": 60,
-      "freshSquadDepthRecords": 48,
-      "oddsHistoryRecords": 50000,
-      "survivabilityOddsHistoryRecords": 21,
-      "scorerOddsHistoryRecords": 1450,
-      "heatHistoryRecords": 711,
-      "squadDepthHistoryRecords": 48,
-      "playerStatsRecords": 819,
-      "newsArticleCount": 35,
-      "teamStatsCount": 48,
-      "teamsWithRecentMatches": 48,
-      "requiredTeamCount": 48,
-      "teamsWithTwentyMatchSamples": 48,
-      "teamTwentyMatchCoverage": 1,
-      "minimumTeamMatchSample": 20,
-      "missingTwentyMatchTeams": [],
-      "fixtureOddsCoverage": 0.815,
-      "fixtureHeatCoverage": 0.938,
-      "squadDepthCoverage": 1,
-      "climateProfileCoverage": 1,
-      "heatMemoryCoverage": 0.604,
-      "missingClimateProfileTeams": [],
-      "missingHeatMemoryTeams": [
-        "Algeria",
-        "Austria",
-        "Belgium",
-        "Bosnia and Herzegovina",
-        "Cape Verde",
-        "Curaçao",
-        "Czechia",
-        "DR Congo",
-        "Egypt",
-        "Haiti",
-        "Iraq",
-        "Ivory Coast",
-        "Jordan",
-        "New Zealand",
-        "Panama",
-        "Paraguay"
-      ],
-      "fixtureNewsCoverage": 0.5,
-      "message": "Real public-web data was gathered and scored. Source misses are recorded instead of filled with made-up data."
-    },
-    "sourceHealth": {
-      "byKind": {
-        "fixtures": {
-          "ok": 2,
-          "empty": 0,
-          "error": 0,
-          "records": 119
-        },
-        "stats": {
-          "ok": 50,
-          "empty": 0,
-          "error": 5,
-          "records": 3132
-        },
-        "team_profile": {
-          "ok": 47,
-          "empty": 7,
-          "error": 2,
-          "records": 47
-        },
-        "news": {
-          "ok": 2,
-          "empty": 1,
-          "error": 0,
-          "records": 36
-        },
-        "odds": {
-          "ok": 63,
-          "empty": 64,
-          "error": 3,
-          "records": 2123
-        },
-        "weather": {
-          "ok": 16,
-          "empty": 5,
-          "error": 0,
-          "records": 60
-        },
-        "squad_depth": {
-          "ok": 48,
-          "empty": 1,
-          "error": 0,
-          "records": 93
-        }
-      },
-      "failures": [
-        {
-          "id": "source_30db32b9",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Canada public profile 1",
-          "url": "https://en.wikipedia.org/wiki/Canada_national_football_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for Canada."
-        },
-        {
-          "id": "source_e9665a3e",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Canada public profile 2",
-          "url": "https://en.wikipedia.org/wiki/Canada_national_soccer_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for Canada."
-        },
-        {
-          "id": "source_8c7fce9",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "stats",
-          "source": "USA public results 1",
-          "url": "https://en.wikipedia.org/wiki/United_States_men's_national_football_team_results_(2020%E2%80%93present)",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_d27f2664",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "USA public profile 1",
-          "url": "https://en.wikipedia.org/wiki/United_States_men's_national_football_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for USA."
-        },
-        {
-          "id": "source_d59ce147",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "stats",
-          "source": "Australia public results 1",
-          "url": "https://en.wikipedia.org/wiki/Australia_national_football_team_results_(2020%E2%80%93present)",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_395eaec3",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Australia public profile 1",
-          "url": "https://en.wikipedia.org/wiki/Australia_national_football_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for Australia."
-        },
-        {
-          "id": "source_bbfa8480",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Australia public profile 2",
-          "url": "https://en.wikipedia.org/wiki/Australia_national_soccer_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for Australia."
-        },
-        {
-          "id": "source_ba16f8a7",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "stats",
-          "source": "Haiti public results 1",
-          "url": "https://en.wikipedia.org/wiki/Haiti_national_football_team_results_(2020%E2%80%93present)",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_159d4ca",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "stats",
-          "source": "Haiti public results 2",
-          "url": "https://en.wikipedia.org/wiki/Haiti_national_soccer_team_results_(2020%E2%80%93present)",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_c47b0749",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "stats",
-          "source": "Haiti public results 3",
-          "url": "https://en.wikipedia.org/wiki/Haiti_men%27s_national_soccer_team_results_(2020%E2%80%93present)",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_b896811b",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Sweden public profile 1",
-          "url": "https://en.wikipedia.org/wiki/Sweden_national_football_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for Sweden."
-        },
-        {
-          "id": "source_96aa79dd",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Sweden public profile 2",
-          "url": "https://en.wikipedia.org/wiki/Sweden_national_soccer_team",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_f3a8b5dc",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "Sweden public profile 3",
-          "url": "https://en.wikipedia.org/wiki/Sweden_men%27s_national_soccer_team",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_ac4bd8a5",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "team_profile",
-          "source": "New Zealand public profile 1",
-          "url": "https://en.wikipedia.org/wiki/New_Zealand_national_football_team",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public team page but found no manager/profile fields for New Zealand."
-        },
-        {
-          "id": "source_ce6faa62",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "news",
-          "source": "FIFA World Cup Articles",
-          "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
-        },
-        {
-          "id": "source_f1b662d3",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "odds",
-          "source": "OnlyOdds match pages: Canada v Bosnia and Herzegovina",
-          "url": "https://worldcup.onlyodds.co.uk/match/canada-v-bosnia-and-herzegovina",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_e81472c5",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "odds",
-          "source": "OnlyOdds match pages: Switzerland v Bosnia and Herzegovina",
-          "url": "https://worldcup.onlyodds.co.uk/match/switzerland-v-bosnia-and-herzegovina",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_8c5b99ca",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "odds",
-          "source": "OnlyOdds match pages: Switzerland v Canada",
-          "url": "https://worldcup.onlyodds.co.uk/match/switzerland-v-canada",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public match page but found no supported odds offers."
-        },
-        {
-          "id": "source_7b48ecf9",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "odds",
-          "source": "OnlyOdds match pages: Bosnia and Herzegovina v Qatar",
-          "url": "https://worldcup.onlyodds.co.uk/match/bosnia-and-herzegovina-v-qatar",
-          "status": "error",
-          "records": 0,
-          "reason": "404 Not Found"
-        },
-        {
-          "id": "source_f2aac3d8",
-          "createdAt": "2026-06-12T16:46:46.467Z",
-          "kind": "odds",
-          "source": "OnlyOdds match pages: Morocco v Haiti",
-          "url": "https://worldcup.onlyodds.co.uk/match/morocco-v-haiti",
-          "status": "empty",
-          "records": 0,
-          "reason": "Fetched public match page but found no supported odds offers."
-        }
-      ]
-    },
-    "intelligence": {
-      "teamCount": 48,
-      "observationCount": 48,
-      "outcomeLearningCount": 16,
-      "lastOutcomeSettlement": {
-        "examinedLegCount": 163,
-        "insertedCount": 16,
-        "skipped": {
-          "noRecommendations": 0,
-          "noMatch": 147,
-          "unknownMarket": 0,
-          "alreadySettled": 0
-        }
-      }
-    },
-    "eligibleLegCount": 101,
-    "betslip": [
-      {
-        "id": "single_leg_81e78886",
-        "category": "single",
-        "type": "single",
-        "legCount": 1,
-        "combinedDecimalOdds": 2.75,
-        "combinedProbability": 0.562,
-        "score": 100,
-        "legs": [
-          {
-            "id": "leg_81e78886",
-            "fixtureId": "fixture_f3ee58df",
-            "fixtureDate": "2026-06-22T21:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.75,
-            "modelProbability": 0.562,
-            "confidence": 0.7913,
-            "riskTag": "calculated_risk"
-          }
-        ]
-      },
-      {
-        "id": "double_leg_7f8bd221_leg_112b358d",
-        "category": "double",
-        "type": "double",
-        "legCount": 2,
-        "combinedDecimalOdds": 5.54,
-        "combinedProbability": 0.4044,
-        "score": 100,
-        "legs": [
-          {
-            "id": "leg_7f8bd221",
-            "fixtureId": "fixture_cd0e426c",
-            "fixtureDate": "2026-06-14T17:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "All British Casino",
-            "decimalOdds": 3.4,
-            "modelProbability": 0.6121,
-            "confidence": 0.8216,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_112b358d",
-            "fixtureId": "fixture_f99f832e",
-            "fixtureDate": "2026-06-24T22:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 1.63,
-            "modelProbability": 0.6606,
-            "confidence": 0.7966,
-            "riskTag": "steady_edge"
-          }
-        ]
-      },
-      {
-        "id": "trixie_leg_7f8bd221_leg_d679296f_leg_112b358d",
-        "category": "trixie",
-        "type": "trixie",
-        "legCount": 3,
-        "combinedDecimalOdds": 14.58,
-        "combinedProbability": 0.2261,
-        "score": 100,
-        "legs": [
-          {
-            "id": "leg_7f8bd221",
-            "fixtureId": "fixture_cd0e426c",
-            "fixtureDate": "2026-06-14T17:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "All British Casino",
-            "decimalOdds": 3.4,
-            "modelProbability": 0.6121,
-            "confidence": 0.8216,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_d679296f",
-            "fixtureId": "fixture_b4d82456",
-            "fixtureDate": "2026-06-20T00:30:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.63,
-            "modelProbability": 0.5591,
-            "confidence": 0.7895,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_112b358d",
-            "fixtureId": "fixture_f99f832e",
-            "fixtureDate": "2026-06-24T22:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 1.63,
-            "modelProbability": 0.6606,
-            "confidence": 0.7966,
-            "riskTag": "steady_edge"
-          }
-        ]
-      },
-      {
-        "id": "accumulator_leg_7f8bd221_leg_d679296f_leg_1af87e40",
-        "category": "accumulator_3",
-        "type": "accumulator",
-        "legCount": 3,
-        "combinedDecimalOdds": 17.08,
-        "combinedProbability": 0.2252,
-        "score": 100,
-        "legs": [
-          {
-            "id": "leg_7f8bd221",
-            "fixtureId": "fixture_cd0e426c",
-            "fixtureDate": "2026-06-14T17:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "All British Casino",
-            "decimalOdds": 3.4,
-            "modelProbability": 0.6121,
-            "confidence": 0.8216,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_d679296f",
-            "fixtureId": "fixture_b4d82456",
-            "fixtureDate": "2026-06-20T00:30:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.63,
-            "modelProbability": 0.5591,
-            "confidence": 0.7895,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_1af87e40",
-            "fixtureId": "fixture_c68ca6e3",
-            "fixtureDate": "2026-06-23T23:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 1.91,
-            "modelProbability": 0.6581,
-            "confidence": 0.7993,
-            "riskTag": "calculated_risk"
-          }
-        ]
-      },
-      {
-        "id": "accumulator_leg_7f8bd221_leg_d679296f_leg_c3a1def7_leg_b2777",
-        "category": "accumulator_4",
-        "type": "accumulator",
-        "legCount": 4,
-        "combinedDecimalOdds": 37.31,
-        "combinedProbability": 0.1416,
-        "score": 100,
-        "legs": [
-          {
-            "id": "leg_7f8bd221",
-            "fixtureId": "fixture_cd0e426c",
-            "fixtureDate": "2026-06-14T17:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "All British Casino",
-            "decimalOdds": 3.4,
-            "modelProbability": 0.6121,
-            "confidence": 0.8216,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_d679296f",
-            "fixtureId": "fixture_b4d82456",
-            "fixtureDate": "2026-06-20T00:30:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.63,
-            "modelProbability": 0.5591,
-            "confidence": 0.7895,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_c3a1def7",
-            "fixtureId": "fixture_c68ca6e3",
-            "fixtureDate": "2026-06-23T23:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.14,
-            "modelProbability": 0.651,
-            "confidence": 0.819,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_b2777618",
-            "fixtureId": "fixture_bc8dec5c",
-            "fixtureDate": "2026-06-20T17:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 1.95,
-            "modelProbability": 0.6354,
-            "confidence": 0.7578,
-            "riskTag": "calculated_risk"
-          }
-        ]
-      },
-      {
-        "id": "accumulator_leg_7f8bd221_leg_c3a1def7_leg_103dcd98_leg_ea6c0",
-        "category": "accumulator_5",
-        "type": "accumulator",
-        "legCount": 5,
-        "combinedDecimalOdds": 59.63,
-        "combinedProbability": 0.0951,
-        "score": 89.16,
-        "legs": [
-          {
-            "id": "leg_7f8bd221",
-            "fixtureId": "fixture_cd0e426c",
-            "fixtureDate": "2026-06-14T17:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "All British Casino",
-            "decimalOdds": 3.4,
-            "modelProbability": 0.6121,
-            "confidence": 0.8216,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_c3a1def7",
-            "fixtureId": "fixture_c68ca6e3",
-            "fixtureDate": "2026-06-23T23:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.14,
-            "modelProbability": 0.651,
-            "confidence": 0.819,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_103dcd98",
-            "fixtureId": "fixture_22685454",
-            "fixtureDate": "2026-06-21T19:00:00.000Z",
-            "market": "both_teams_to_score",
-            "bookmaker": "Pub",
-            "decimalOdds": 2.05,
-            "modelProbability": 0.6056,
-            "confidence": 0.7923,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_ea6c00cd",
-            "fixtureId": "fixture_b2dffeda",
-            "fixtureDate": "2026-06-13T01:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 2.05,
-            "modelProbability": 0.6205,
-            "confidence": 0.8034,
-            "riskTag": "calculated_risk"
-          },
-          {
-            "id": "leg_b2777618",
-            "fixtureId": "fixture_bc8dec5c",
-            "fixtureDate": "2026-06-20T17:00:00.000Z",
-            "market": "over_2_5_goals",
-            "bookmaker": "QuickBet",
-            "decimalOdds": 1.95,
-            "modelProbability": 0.6354,
             "confidence": 0.7578,
             "riskTag": "calculated_risk"
           }
