@@ -1,6 +1,6 @@
 {
-  "id": "app_scan_869f8733",
-  "createdAt": "2026-12-09T12:49:37.789Z",
+  "id": "app_scan_62acab46",
+  "createdAt": "2026-12-10T15:25:01.548Z",
   "scheduled": true,
   "settings": {
     "stake": 10,
@@ -25,7 +25,7 @@
     "heatRecords": 0,
     "squadDepthRecords": 0,
     "playerStats": 805,
-    "newsArticles": 35,
+    "newsArticles": 32,
     "teamStats": 0,
     "matchHistoryRecords": 0,
     "postMatchStatsCollected": 17,
@@ -54,7 +54,7 @@
     "playerStatsRecords": 805,
     "playerShotCoverage": 0,
     "playerAssistCoverage": 0.017,
-    "newsArticleCount": 35,
+    "newsArticleCount": 32,
     "teamStatsCount": 0,
     "postMatchStatsRecords": 80,
     "realPostMatchTeamCoverage": 0,
@@ -87,7 +87,7 @@
     "message": "The database is still collecting real public-web data, including full 20-match team samples. Missing sources are visible in source health."
   },
   "survivabilityMarketCoverage": {
-    "createdAt": "2026-12-09T12:49:37.789Z",
+    "createdAt": "2026-12-10T15:25:01.548Z",
     "gateVersion": "survivability-public-web-v1",
     "enabled": true,
     "status": "collecting",
@@ -652,8 +652,8 @@
     },
     "failures": [
       {
-        "id": "source_744b7b7d",
-        "createdAt": "2026-12-09T12:49:37.789Z",
+        "id": "source_61a63190",
+        "createdAt": "2026-12-10T15:25:01.548Z",
         "kind": "fixtures",
         "source": "DCS World Cup public schedule",
         "url": "https://wc.dcs.pm/",
@@ -662,8 +662,8 @@
         "reason": "Fetched public page but found no fixture rows matching team-v-team patterns."
       },
       {
-        "id": "source_88174751",
-        "createdAt": "2026-12-09T12:49:37.789Z",
+        "id": "source_7571fd64",
+        "createdAt": "2026-12-10T15:25:01.548Z",
         "kind": "news",
         "source": "FIFA World Cup Articles",
         "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
@@ -672,8 +672,8 @@
         "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
       },
       {
-        "id": "source_82ffbddd",
-        "createdAt": "2026-12-09T12:49:37.789Z",
+        "id": "source_705a73f0",
+        "createdAt": "2026-12-10T15:25:01.548Z",
         "kind": "squad_depth",
         "source": "Wikipedia 2026 FIFA World Cup squads",
         "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
@@ -1909,7 +1909,7 @@
       }
     },
     "lastPredictionReflection": {
-      "examinedPredictionCount": 9909,
+      "examinedPredictionCount": 9891,
       "insertedCount": 0,
       "updatedCount": 3163,
       "upsertedCount": 3163
