@@ -1,5 +1,19 @@
 [
   {
+    "id": "intel_run_b9a0e75e",
+    "createdAt": "2026-12-12T15:37:49.399Z",
+    "teamCount": 0,
+    "observationCount": 0,
+    "marketMovementCount": 2396,
+    "averageDataConfidence": 0,
+    "averageAbsoluteLearnedEdge": 0,
+    "highConfidenceTeamCount": 0,
+    "lowCoverageTeamCount": 0,
+    "estimatedEventOnlyTeamCount": 0,
+    "topPositiveEdges": [],
+    "topNegativeEdges": []
+  },
+  {
     "id": "intel_run_9f9591b9",
     "createdAt": "2026-12-11T16:27:09.520Z",
     "teamCount": 0,
@@ -10787,214 +10801,6 @@
       {
         "team": "Bosnia and Herzegovina",
         "learnedEdge": -0.1097,
-        "dataConfidence": 0.6713,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.25 PPG, xG 1.489-1.596",
-          "recent form cooling",
-          "17 news item(s), news impact 0.0646"
-        ]
-      },
-      {
-        "team": "Iraq",
-        "learnedEdge": -0.0973,
-        "dataConfidence": 0.8311,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.65 PPG, xG 1.198-1.27",
-          "recent form cooling",
-          "8 news item(s), news impact 0.0964"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "intel_run_c46498ab",
-    "createdAt": "2026-06-19T19:12:01.825Z",
-    "teamCount": 48,
-    "observationCount": 0,
-    "marketMovementCount": 0,
-    "averageDataConfidence": 0.804,
-    "averageAbsoluteLearnedEdge": 0.1295,
-    "highConfidenceTeamCount": 45,
-    "lowCoverageTeamCount": 0,
-    "estimatedEventOnlyTeamCount": 48,
-    "topPositiveEdges": [
-      {
-        "team": "USA",
-        "learnedEdge": 0.292,
-        "dataConfidence": 0.7381,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.65 PPG, xG 1.954-1.558",
-          "recent form improving",
-          "58 news item(s), news impact 0.0831"
-        ]
-      },
-      {
-        "team": "Mexico",
-        "learnedEdge": 0.2737,
-        "dataConfidence": 0.7203,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.7 PPG, xG 1.45-1.054",
-          "recent form improving",
-          "70 news item(s), news impact 0.0926"
-        ]
-      },
-      {
-        "team": "Netherlands",
-        "learnedEdge": 0.255,
-        "dataConfidence": 0.8447,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.05 PPG, xG 2.137-1.306",
-          "recent form improving",
-          "11 news item(s), news impact 0.0522"
-        ]
-      },
-      {
-        "team": "Colombia",
-        "learnedEdge": 0.2511,
-        "dataConfidence": 0.8066,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.4 PPG, xG 2.353-1.162",
-          "recent form improving",
-          "10 news item(s), news impact 0.091"
-        ]
-      },
-      {
-        "team": "Belgium",
-        "learnedEdge": 0.2458,
-        "dataConfidence": 0.7911,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.55 PPG, xG 2.177-1.41",
-          "recent form improving",
-          "10 news item(s), news impact 0.0736"
-        ]
-      },
-      {
-        "team": "Paraguay",
-        "learnedEdge": 0.238,
-        "dataConfidence": 0.8033,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.7 PPG, xG 1.774-1.414",
-          "recent form improving",
-          "25 news item(s), news impact 0.1034"
-        ]
-      },
-      {
-        "team": "England",
-        "learnedEdge": 0.22,
-        "dataConfidence": 0.8273,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.35 PPG, xG 1.777-0.874",
-          "recent form improving",
-          "180 news item(s), news impact 0.1"
-        ]
-      },
-      {
-        "team": "Cape Verde",
-        "learnedEdge": 0.2174,
-        "dataConfidence": 0.8272,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.35 PPG, xG 1.26-1.312",
-          "recent form improving",
-          "10 news item(s), news impact 0.045"
-        ]
-      }
-    ],
-    "topNegativeEdges": [
-      {
-        "team": "Tunisia",
-        "learnedEdge": -0.1849,
-        "dataConfidence": 0.8443,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.7 PPG, xG 1.306-1.27",
-          "recent form cooling",
-          "5 news item(s), news impact 0.0462"
-        ]
-      },
-      {
-        "team": "Qatar",
-        "learnedEdge": -0.1518,
-        "dataConfidence": 0.7207,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.9 PPG, xG 1.595-1.759",
-          "recent form cooling",
-          "23 news item(s), news impact 0.0048"
-        ]
-      },
-      {
-        "team": "Uzbekistan",
-        "learnedEdge": -0.1493,
-        "dataConfidence": 0.8046,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.75 PPG, xG 1.63-1.162",
-          "recent form cooling",
-          "10 news item(s), news impact 0.1051"
-        ]
-      },
-      {
-        "team": "Algeria",
-        "learnedEdge": -0.1331,
-        "dataConfidence": 0.8311,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.35 PPG, xG 2.281-1.054",
-          "recent form cooling",
-          "10 news item(s), news impact 0.0753"
-        ]
-      },
-      {
-        "team": "Saudi Arabia",
-        "learnedEdge": -0.1157,
-        "dataConfidence": 0.8311,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.45 PPG, xG 1.285-1.138",
-          "recent form cooling",
-          "5 news item(s), news impact 0.043"
-        ]
-      },
-      {
-        "team": "Croatia",
-        "learnedEdge": -0.1131,
-        "dataConfidence": 0.8262,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.65 PPG, xG 1.921-1.522",
-          "recent form cooling",
-          "50 news item(s), news impact 0.1"
-        ]
-      },
-      {
-        "team": "Bosnia and Herzegovina",
-        "learnedEdge": -0.1064,
         "dataConfidence": 0.6713,
         "matchWindowAvailable": 20,
         "eventMetricQuality": 0.34,
