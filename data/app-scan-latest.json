@@ -1,6 +1,6 @@
 {
-  "id": "app_scan_f734b407",
-  "createdAt": "2026-12-25T07:42:04.485Z",
+  "id": "app_scan_db7b2971",
+  "createdAt": "2026-12-26T07:18:39.010Z",
   "scheduled": true,
   "settings": {
     "stake": 10,
@@ -87,7 +87,7 @@
     "message": "The database is still collecting real public-web data, including full 20-match team samples. Missing sources are visible in source health."
   },
   "survivabilityMarketCoverage": {
-    "createdAt": "2026-12-25T07:42:04.485Z",
+    "createdAt": "2026-12-26T07:18:39.010Z",
     "gateVersion": "survivability-public-web-v1",
     "enabled": true,
     "status": "collecting",
@@ -652,8 +652,8 @@
     },
     "failures": [
       {
-        "id": "source_56452051",
-        "createdAt": "2026-12-25T07:42:04.485Z",
+        "id": "source_f417d1bb",
+        "createdAt": "2026-12-26T07:18:39.010Z",
         "kind": "fixtures",
         "source": "DCS World Cup public schedule",
         "url": "https://wc.dcs.pm/",
@@ -662,8 +662,8 @@
         "reason": "Fetched public page but found no fixture rows matching team-v-team patterns."
       },
       {
-        "id": "source_6a10ec25",
-        "createdAt": "2026-12-25T07:42:04.485Z",
+        "id": "source_7e39d8f",
+        "createdAt": "2026-12-26T07:18:39.010Z",
         "kind": "news",
         "source": "FIFA World Cup Articles",
         "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
@@ -672,8 +672,8 @@
         "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
       },
       {
-        "id": "source_64f962b1",
-        "createdAt": "2026-12-25T07:42:04.485Z",
+        "id": "source_2cc141b",
+        "createdAt": "2026-12-26T07:18:39.010Z",
         "kind": "squad_depth",
         "source": "Wikipedia 2026 FIFA World Cup squads",
         "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
@@ -1909,7 +1909,7 @@
       }
     },
     "lastPredictionReflection": {
-      "examinedPredictionCount": 9641,
+      "examinedPredictionCount": 9623,
       "insertedCount": 0,
       "updatedCount": 3163,
       "upsertedCount": 3163
