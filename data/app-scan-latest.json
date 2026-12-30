@@ -1,6 +1,6 @@
 {
-  "id": "app_scan_22a38e6d",
-  "createdAt": "2026-12-29T08:23:04.188Z",
+  "id": "app_scan_4076f1ad",
+  "createdAt": "2026-12-30T07:57:40.573Z",
   "scheduled": true,
   "settings": {
     "stake": 10,
@@ -87,7 +87,7 @@
     "message": "The database is still collecting real public-web data, including full 20-match team samples. Missing sources are visible in source health."
   },
   "survivabilityMarketCoverage": {
-    "createdAt": "2026-12-29T08:23:04.188Z",
+    "createdAt": "2026-12-30T07:57:40.573Z",
     "gateVersion": "survivability-public-web-v1",
     "enabled": true,
     "status": "collecting",
@@ -652,8 +652,8 @@
     },
     "failures": [
       {
-        "id": "source_71149eb7",
-        "createdAt": "2026-12-29T08:23:04.188Z",
+        "id": "source_1cf381f7",
+        "createdAt": "2026-12-30T07:57:40.573Z",
         "kind": "fixtures",
         "source": "DCS World Cup public schedule",
         "url": "https://wc.dcs.pm/",
@@ -662,8 +662,8 @@
         "reason": "Fetched public page but found no fixture rows matching team-v-team patterns."
       },
       {
-        "id": "source_84e06a8b",
-        "createdAt": "2026-12-29T08:23:04.188Z",
+        "id": "source_30bf4dcb",
+        "createdAt": "2026-12-30T07:57:40.573Z",
         "kind": "news",
         "source": "FIFA World Cup Articles",
         "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
@@ -672,8 +672,8 @@
         "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
       },
       {
-        "id": "source_7fc8e117",
-        "createdAt": "2026-12-29T08:23:04.188Z",
+        "id": "source_2ba7c457",
+        "createdAt": "2026-12-30T07:57:40.573Z",
         "kind": "squad_depth",
         "source": "Wikipedia 2026 FIFA World Cup squads",
         "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
@@ -1898,18 +1898,18 @@
       }
     },
     "lastOutcomeSettlement": {
-      "examinedLegCount": 3652,
+      "examinedLegCount": 3651,
       "insertedCount": 0,
       "skipped": {
         "noRecommendations": 0,
-        "noMatch": 134,
+        "noMatch": 133,
         "unknownMarket": 305,
         "latePrediction": 0,
         "alreadySettled": 3213
       }
     },
     "lastPredictionReflection": {
-      "examinedPredictionCount": 9569,
+      "examinedPredictionCount": 9556,
       "insertedCount": 0,
       "updatedCount": 3163,
       "upsertedCount": 3163

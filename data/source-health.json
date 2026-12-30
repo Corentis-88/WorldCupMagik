@@ -1,5 +1,97 @@
 [
   {
+    "id": "source_1cf381f7",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "fixtures",
+    "source": "DCS World Cup public schedule",
+    "url": "https://wc.dcs.pm/",
+    "status": "empty",
+    "records": 0,
+    "reason": "Fetched public page but found no fixture rows matching team-v-team patterns."
+  },
+  {
+    "id": "source_94262db6",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "fixtures",
+    "source": "OnlyOdds World Cup fixtures",
+    "url": "https://worldcup.onlyodds.co.uk/world-cup",
+    "status": "ok",
+    "records": 49,
+    "reason": ""
+  },
+  {
+    "id": "source_d4cd02fe",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "post_match_stats_schedule",
+    "source": "FOX Sports World Cup boxscores",
+    "url": "https://www.foxsports.com/soccer/fifa-world-cup-men/schedule",
+    "status": "ok",
+    "records": 21,
+    "reason": ""
+  },
+  {
+    "id": "source_ffd0f116",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "post_match_stats_boxscores",
+    "source": "FOX Sports World Cup boxscores",
+    "url": "https://www.foxsports.com/soccer/fifa-world-cup-men/schedule",
+    "status": "ok",
+    "records": 17,
+    "reason": "21 page(s) checked; 4 without settled stats"
+  },
+  {
+    "id": "source_30bf4dcb",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "news",
+    "source": "FIFA World Cup Articles",
+    "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles",
+    "status": "empty",
+    "records": 0,
+    "reason": "Fetched public source but found no team/tournament news links for the selected fixture window."
+  },
+  {
+    "id": "source_22486371",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "news",
+    "source": "BBC Sport Football RSS",
+    "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "status": "ok",
+    "records": 18,
+    "reason": ""
+  },
+  {
+    "id": "source_71c3f69b",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "news",
+    "source": "The Guardian Football RSS",
+    "url": "https://www.theguardian.com/football/rss",
+    "status": "ok",
+    "records": 18,
+    "reason": ""
+  },
+  {
+    "id": "source_c64fc505",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "odds-integrity",
+    "source": "Odds integrity gate",
+    "url": "",
+    "status": "ok",
+    "records": 0,
+    "reason": "All extracted odds passed integrity checks.",
+    "quarantinedRecords": 0,
+    "quarantineReasons": {}
+  },
+  {
+    "id": "source_2ba7c457",
+    "createdAt": "2026-12-30T07:57:40.573Z",
+    "kind": "squad_depth",
+    "source": "Wikipedia 2026 FIFA World Cup squads",
+    "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+    "status": "empty",
+    "records": 0,
+    "reason": "Fetched shared squad page but found no usable team squad sections."
+  },
+  {
     "id": "source_71149eb7",
     "createdAt": "2026-12-29T08:23:04.188Z",
     "kind": "fixtures",
@@ -200217,95 +200309,5 @@
     "status": "ok",
     "records": 1,
     "reason": ""
-  },
-  {
-    "id": "source_5b51402d",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "stats",
-    "source": "Panama public results 1",
-    "url": "https://en.wikipedia.org/wiki/Panama_national_football_team_results_(2020%E2%80%93present)",
-    "status": "ok",
-    "records": 70,
-    "reason": ""
-  },
-  {
-    "id": "source_ba7cbef6",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Panama PlayerStats assists",
-    "url": "https://playerstats.football/world-cup/panama/goals-assists",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Panama."
-  },
-  {
-    "id": "source_e7c64c14",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Panama PlayerStats shots",
-    "url": "https://playerstats.football/world-cup/panama/total-shots",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Panama."
-  },
-  {
-    "id": "source_6c3849e7",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Panama PlayerStats shots on target",
-    "url": "https://playerstats.football/world-cup/panama/shots-on-target",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Panama."
-  },
-  {
-    "id": "source_5aaba05e",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "team_profile",
-    "source": "Panama public profile 1",
-    "url": "https://en.wikipedia.org/wiki/Panama_national_football_team",
-    "status": "ok",
-    "records": 1,
-    "reason": ""
-  },
-  {
-    "id": "source_6465550d",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "stats",
-    "source": "Uzbekistan public results 1",
-    "url": "https://en.wikipedia.org/wiki/Uzbekistan_national_football_team_results_(2020%E2%80%93present)",
-    "status": "ok",
-    "records": 67,
-    "reason": ""
-  },
-  {
-    "id": "source_13d1f59a",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Uzbekistan PlayerStats assists",
-    "url": "https://playerstats.football/world-cup/uzbekistan/goals-assists",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Uzbekistan."
-  },
-  {
-    "id": "source_5c26fe38",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Uzbekistan PlayerStats shots",
-    "url": "https://playerstats.football/world-cup/uzbekistan/total-shots",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Uzbekistan."
-  },
-  {
-    "id": "source_4987128b",
-    "createdAt": "2026-06-15T06:13:37.823Z",
-    "kind": "player_stats",
-    "source": "Uzbekistan PlayerStats shots on target",
-    "url": "https://playerstats.football/world-cup/uzbekistan/shots-on-target",
-    "status": "empty",
-    "records": 0,
-    "reason": "Fetched public player-stat page but found no usable player rows for Uzbekistan."
   }
 ]
