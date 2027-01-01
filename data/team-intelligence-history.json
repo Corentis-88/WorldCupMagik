@@ -1,5 +1,19 @@
 [
   {
+    "id": "intel_run_bc73131d",
+    "createdAt": "2027-01-01T08:26:04.310Z",
+    "teamCount": 0,
+    "observationCount": 0,
+    "marketMovementCount": 2396,
+    "averageDataConfidence": 0,
+    "averageAbsoluteLearnedEdge": 0,
+    "highConfidenceTeamCount": 0,
+    "lowCoverageTeamCount": 0,
+    "estimatedEventOnlyTeamCount": 0,
+    "topPositiveEdges": [],
+    "topNegativeEdges": []
+  },
+  {
     "id": "intel_run_77101999",
     "createdAt": "2026-12-31T07:59:03.565Z",
     "teamCount": 0,
@@ -7190,178 +7204,6 @@
           "20-match form 1.3 PPG, xG 1.31-1.267",
           "30 news item(s), news impact 0.006",
           "market intelligence 0% movement, consensus 5.5 across 1 bookie(s)"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "intel_run_4ac3eb82",
-    "createdAt": "2026-07-03T08:29:41.401Z",
-    "teamCount": 16,
-    "observationCount": 0,
-    "marketMovementCount": 0,
-    "averageDataConfidence": 0.7453,
-    "averageAbsoluteLearnedEdge": 0.1006,
-    "highConfidenceTeamCount": 16,
-    "lowCoverageTeamCount": 0,
-    "estimatedEventOnlyTeamCount": 16,
-    "topPositiveEdges": [
-      {
-        "team": "Colombia",
-        "learnedEdge": 0.26,
-        "dataConfidence": 0.7578,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.3 PPG, xG 2.064-1.088",
-          "recent form improving",
-          "12 news item(s), news impact 0.0868"
-        ]
-      },
-      {
-        "team": "Ghana",
-        "learnedEdge": 0.241,
-        "dataConfidence": 0.7607,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.05 PPG, xG 1.354-1.557",
-          "recent form improving",
-          "29 news item(s), news impact 0.139"
-        ]
-      },
-      {
-        "team": "Mexico",
-        "learnedEdge": 0.2301,
-        "dataConfidence": 0.7203,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.9 PPG, xG 1.486-1",
-          "recent form improving",
-          "87 news item(s), news impact 0.0862"
-        ]
-      },
-      {
-        "team": "USA",
-        "learnedEdge": 0.1298,
-        "dataConfidence": 0.7174,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.95 PPG, xG 2.051-1.242",
-          "71 news item(s), news impact 0.0682",
-          "25 scorer record(s), top scorer signal 0.081"
-        ]
-      },
-      {
-        "team": "Belgium",
-        "learnedEdge": 0.1285,
-        "dataConfidence": 0.7192,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.75 PPG, xG 2.293-1.297",
-          "recent form improving",
-          "23 news item(s), news impact 0.0368"
-        ]
-      },
-      {
-        "team": "Norway",
-        "learnedEdge": 0.1144,
-        "dataConfidence": 0.7172,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.85 PPG, xG 1.892-1.201",
-          "16 news item(s), news impact 0.0885",
-          "16 scorer record(s), top scorer signal 0.099"
-        ]
-      },
-      {
-        "team": "England",
-        "learnedEdge": 0.1098,
-        "dataConfidence": 0.7208,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.3 PPG, xG 1.683-0.761",
-          "218 news item(s), news impact 0.099",
-          "13 scorer record(s), top scorer signal 0.0945"
-        ]
-      },
-      {
-        "team": "Brazil",
-        "learnedEdge": 0.1073,
-        "dataConfidence": 0.7196,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.15 PPG, xG 2.319-1.385",
-          "recent form improving",
-          "58 news item(s), news impact 0.0403"
-        ]
-      }
-    ],
-    "topNegativeEdges": [
-      {
-        "team": "Morocco",
-        "learnedEdge": -0.062,
-        "dataConfidence": 0.7627,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.15 PPG, xG 1.748-0.857",
-          "recent form cooling",
-          "51 news item(s), news impact 0.0426"
-        ]
-      },
-      {
-        "team": "Australia",
-        "learnedEdge": -0.0453,
-        "dataConfidence": 0.7603,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.1 PPG, xG 1.947-1.1",
-          "recent form cooling",
-          "55 news item(s), news impact 0.0501"
-        ]
-      },
-      {
-        "team": "Canada",
-        "learnedEdge": -0.0316,
-        "dataConfidence": 0.7616,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.85 PPG, xG 2.236-1.105",
-          "57 news item(s), news impact 0.078",
-          "market intelligence 218.54% movement, consensus 5.67 across 1 bookie(s)"
-        ]
-      },
-      {
-        "team": "Cape Verde",
-        "learnedEdge": -0.0215,
-        "dataConfidence": 0.7605,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 1.3 PPG, xG 1.31-1.267",
-          "27 news item(s), news impact 0.0132",
-          "market intelligence 187.96% movement, consensus 5.5 across 1 bookie(s)"
-        ]
-      },
-      {
-        "team": "France",
-        "learnedEdge": -0.0199,
-        "dataConfidence": 0.764,
-        "matchWindowAvailable": 20,
-        "eventMetricQuality": 0.34,
-        "reasons": [
-          "20-match form 2.2 PPG, xG 2.259-1.365",
-          "55 news item(s), news impact 0.0973",
-          "market intelligence 336.84% movement, consensus 8.3 across 1 bookie(s)"
         ]
       }
     ]
